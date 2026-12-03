@@ -1,0 +1,12 @@
+[package]
+name = "atomic-to-async"
+version = "0.1.0"
+edition = "2024"
+description = "An educational Rust concurrency lab, from atomics to async"
+publish = false
+
+[lib]
+name = "atomic_to_async"
+path = "src/lib.rs"
+
+[dependencies]
